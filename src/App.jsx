@@ -76,8 +76,12 @@ const App = () => {
 
               <div className="relative rounded-2xl overflow-hidden border border-slate-800 bg-[#080d1a]">
                 <img
-                  src="img/ImgAnimadaPersonal.jpg"
+                  src="img/ImgAnimadaPersonal.webp"
                   alt="Carlos Merino - Desarrollador de Software Jr."
+                  width="800"
+                  height="993"
+                  fetchPriority="high"
+                  decoding="async"
                   className="w-full h-auto object-cover opacity-90 group-hover:opacity-100 group-hover:scale-[1.02] transition-all duration-700"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-[#050b14]/40 to-transparent pointer-events-none"></div>
