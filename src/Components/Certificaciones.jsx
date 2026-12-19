@@ -20,7 +20,14 @@ export function Certificaciones() {
             { titulo: "Claude para Programadores", institucion: "Platzi", fecha: "2026", link: "Certificaciones/ClaudeParaProgramadores.pdf", previewImg: "Certificaciones/ClaudeParaProgramadores.pdf" }
         ],
         [
-            { titulo: "Fundamentos de Electrónica", institucion: "Platzi", fecha: "2026", link: "Certificaciones/FundamentosElectronica.pdf", previewImg: "Certificaciones/FundamentosElectronica.pdf" }
+            { titulo: "Fundamentos de Electrónica", institucion: "Platzi", fecha: "2026", link: "Certificaciones/FundamentosElectronica.pdf", previewImg: "Certificaciones/FundamentosElectronica.pdf" },
+            { titulo: "Fundamentos de Arquitectura de Software", institucion: "Platzi", fecha: "Noviembre 2026", link: "Certificaciones/FundamentosArquitecturadeSoftware.pdf", previewImg: "Certificaciones/FundamentosArquitecturadeSoftware.pdf" },
+            { titulo: "Introducción a la Administración de Servidores Linux", institucion: "Platzi", fecha: "Noviembre 2026", link: "Certificaciones/IntroduccionAdministracionServidorLinux.pdf", previewImg: "Certificaciones/IntroduccionAdministracionServidorLinux.pdf" }
+        ],
+        [
+            { titulo: "Uso Seguro y Eficiente de IA en Desarrollo de Software", institucion: "Platzi", fecha: "Diciembre 2026", link: "Certificaciones/UsoEficienteDeIaEnDesarrolloSoftware.pdf", previewImg: "Certificaciones/UsoEficienteDeIaEnDesarrolloSoftware.pdf" },
+            { titulo: "Claude Code para Programadores", institucion: "Platzi", fecha: "Octubre 2026", link: "Certificaciones/ClaudeCodeProgramadores.pdf", previewImg: "Certificaciones/ClaudeCodeProgramadores.pdf" },
+            { titulo: "Gemini en Google Workspace", institucion: "Platzi", fecha: "Octubre 2026", link: "Certificaciones/GeminiGoogleWorkspace.pdf", previewImg: "Certificaciones/GeminiGoogleWorkspace.pdf" }
         ]
     ];
 
@@ -59,7 +66,7 @@ export function Certificaciones() {
                                         </object>
                                     </div>
 
-                                    <h3 className="text-white text-sm font-bold mb-1 truncate">{cert.titulo}</h3>
+                                    <h3 title={cert.titulo} className="text-white text-sm font-bold mb-1 truncate">{cert.titulo}</h3>
                                     <p className="text-slate-500 text-xs mb-4">{cert.institucion}</p>
                                     <div className="mt-auto flex justify-between items-center">
                                         <span className="text-slate-400 text-xs">{cert.fecha}</span>
